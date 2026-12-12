@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <title>#يامال_العز — فخر وعزة وامتنان لجنودنا البواسل | المدرسة المتوسطة السادسة بالقطيف</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Cairo', -apple-system, BlinkMacSystemFont, Tahoma, Arial, sans-serif;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-text-size-adjust: 100%;
+    }
+
+    body {
+      background-color: #031c13;
+      background-image: radial-gradient(circle at top center, #09422d 0%, #031c13 60%, #01110b 100%);
+      color: #f8fafc;
+      line-height: 1.7;
+      min-height: 100vh;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      padding-bottom: env(safe-area-inset-bottom);
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding-left: max(16px, env(safe-area-inset-left));
+      padding-right: max(16px, env(safe-area-inset-right));
+    }
+
+    header {
+      background: rgba(3, 28, 19, 0.96);
+      -webkit-backdrop-filter: blur(10px);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(0, 217, 126, 0.35);
+      padding: 12px 0;
+      position: sticky;
+      top: 0;
+      z-index: 50;
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-wrap: wrap;
+    }
+
+    .brand-badge {
+      background: linear-gradient(135deg, #059669, #00d97e);
+      color: #021a11;
+      font-weight: 900;
+      padding: 6px 12px;
+      border-radius: 10px;
+      font-size: 0.92rem;
+      white-space: nowrap;
+    }
+
+    .hashtag-pill {
+      background: rgba(253, 224, 71, 0.16);
+      color: #fde047;
+      border: 1px solid rgba(253, 224, 71, 0.5);
+      font-weight: 800;
+      padding: 5px 14px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      direction: rtl;
+      unicode-bidi: isolate;
+      display: inline-block;
+    }
+
+    .brand-info h1 {
+      font-size: 1.05rem;
+      font-weight: 800;
+      color: #ffffff;
+    }
+
+    .brand-info p {
+      font-size: 0.82rem;
+      color: #00d97e;
+    }
+
+    .nav-actions {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 44px;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      text-decoration: none;
+      touch-action: manipulation;
+      transition: transform 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .btn:active {
+      transform: scale(0.98);
+    }
+
+    .btn-primary {
+      background: linear-gradient(135deg, #00d97e, #059669);
+      color: #021a11;
+      box-shadow: 0 4px 16px rgba(0, 217, 126, 0.28);
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #fde047, #eab308);
+      color: #1c1917;
+      box-shadow: 0 4px 16px rgba(234, 179, 8, 0.28);
+    }
+
+    .btn-outline {
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      border-color: rgba(0, 217, 126, 0.4);
+    }
+
+    .hero-section {
+      padding: 20px 0 28px;
+    }
+
+    .banner-wrapper {
+      border-radius: 18px;
+      overflow: hidden;
+      border: 2px solid rgba(0, 217, 126, 0.45);
+      box-shadow: 0 16px 40px rgba(0, 0, 0, 0.55);
+      background: #042217;
+      padding: 6px;
+    }
+
+    .banner-wrapper img {
+      width: 100%;
+      height: auto;
+      max-height: none;
+      object-fit: contain;
+      border-radius: 14px;
+      display: block;
+    }
+
+    .credits-strip {
+      margin-top: 16px;
+      background: #072c1e;
+      border: 1px solid rgba(0, 217, 126, 0.35);
+      border-radius: 16px;
+      padding: 14px 18px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+
+    .credits-text {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .credit-pill {
+      background: rgba(0, 0, 0, 0.32);
+      padding: 6px 12px;
+      border-radius: 999px;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      font-size: 0.88rem;
+    }
+
+    .credit-pill strong {
+      color: #fde047;
+    }
+
+    section {
+      padding: 28px 0;
+    }
+
+    .section-header {
+      text-align: center;
+      margin-bottom: 22px;
+    }
+
+    .section-header h2 {
+      font-size: 1.65rem;
+      font-weight: 900;
+      color: #ffffff;
+      margin-bottom: 6px;
+    }
+
+    .section-header p {
+      color: #cbd5e1;
+      font-size: 0.96rem;
+    }
+
+    .flag-showcase-card {
+      background: #072c1e;
+      border: 2px solid rgba(0, 217, 126, 0.45);
+      border-radius: 22px;
+      padding: 24px;
+      max-width: 720px;
+      margin: 0 auto;
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.4);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      text-align: center;
+    }
+
+    .flag-top-row {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+      margin-bottom: 16px;
+    }
+
+    .flag-frame {
+      width: 100%;
+      max-width: 520px;
+      border-radius: 16px;
+      overflow: hidden;
+      border: 3px solid #00d97e;
+      cursor: pointer;
+      position: relative;
+      background: #006C35;
+      box-shadow: 0 10px 28px rgba(0, 217, 126, 0.25);
+      touch-action: manipulation;
+      transition: transform 0.25s ease;
+    }
+
+    .flag-frame:hover {
+      transform: scale(1.015);
+    }
+
+    .flag-frame.playing {
+      border-color: #fde047;
+      box-shadow: 0 0 0 8px rgba(234, 179, 8, 0.25);
+    }
+
+    .flag-frame img {
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      display: block;
+    }
+
+    .flag-overlay-badge {
+      margin-top: 12px;
+      background: rgba(2, 26, 17, 0.92);
+      color: #ffffff;
+      padding: 10px 16px;
+      border-radius: 12px;
+      font-size: 0.9rem;
+      font-weight: 700;
+      border: 1px solid rgba(0, 217, 126, 0.4);
+      width: 100%;
+      max-width: 520px;
+    }
+
+    .bayraq-counter {
+      margin-top: 14px;
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: rgba(0, 0, 0, 0.35);
+      padding: 8px 18px;
+      border-radius: 999px;
+      border: 1px solid #eab308;
+      color: #fde047;
+      font-weight: 800;
+      font-size: 1rem;
+    }
+
+    .roles-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 16px;
+    }
+
+    .role-card {
+      background: linear-gradient(180deg, #093826 0%, #052217 100%);
+      border: 1px solid rgba(0, 217, 126, 0.4);
+      border-radius: 20px;
+      padding: 20px 16px;
+      text-align: center;
+      cursor: pointer;
+      touch-action: manipulation;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+
+    .role-card:hover {
+      transform: translateY(-3px);
+      border-color: #fde047;
+    }
+
+    .role-icon {
+      width: 56px;
+      height: 56px;
+      margin: 0 auto 10px;
+      border-radius: 16px;
+      background: rgba(0, 217, 126, 0.16);
+      border: 1px solid #00d97e;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.7rem;
+    }
+
+    .role-card h3 {
+      font-size: 1.1rem;
+      font-weight: 800;
+      margin-bottom: 6px;
+      color: #ffffff;
+    }
+
+    .role-card p {
+      font-size: 0.86rem;
+      color: #cbd5e1;
+      margin-bottom: 12px;
+    }
+
+    .filter-tabs {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-bottom: 20px;
+    }
+
+    .tab-btn {
+      min-height: 40px;
+      background: rgba(255, 255, 255, 0.08);
+      color: #ffffff;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      padding: 6px 16px;
+      border-radius: 999px;
+      cursor: pointer;
+      font-weight: 700;
+      touch-action: manipulation;
+    }
+
+    .tab-btn.active {
+      background: #00d97e;
+      color: #021a11;
+      border-color: #00d97e;
+    }
+
+    .sync-status {
+      text-align: center;
+      font-size: 0.85rem;
+      color: #fde047;
+      margin-bottom: 14px;
+    }
+
+    .messages-wall {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    .msg-card {
+      background: #072c1e;
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      border-right: 4px solid #00d97e;
+      border-radius: 16px;
+      padding: 16px;
+    }
+
+    .msg-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 8px;
+      gap: 8px;
+    }
+
+    .msg-author {
+      font-weight: 800;
+      color: #ffffff;
+      font-size: 0.94rem;
+    }
+
+    .msg-badge {
+      font-size: 0.76rem;
+      padding: 3px 10px;
+      border-radius: 999px;
+      background: rgba(0, 217, 126, 0.18);
+      color: #00d97e;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+
+    .msg-body {
+      color: #e2e8f0;
+      font-size: 0.92rem;
+      margin-bottom: 12px;
+    }
+
+    .like-btn {
+      min-height: 36px;
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      color: #fde047;
+      padding: 4px 12px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 700;
+      font-size: 0.84rem;
+      touch-action: manipulation;
+    }
+
+    .quiz-card {
+      background: #072c1e;
+      border: 2px solid rgba(0, 217, 126, 0.4);
+      border-radius: 22px;
+      padding: 20px;
+      max-width: 780px;
+      margin: 0 auto;
+    }
+
+    .question-box {
+      background: rgba(0, 0, 0, 0.25);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 16px;
+      padding: 16px;
+      margin-bottom: 14px;
+    }
+
+    .question-title {
+      font-weight: 800;
+      color: #fde047;
+      margin-bottom: 10px;
+      font-size: 1rem;
+    }
+
+    .option-item {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-height: 38px;
+      margin-bottom: 6px;
+      cursor: pointer;
+      font-size: 0.92rem;
+      touch-action: manipulation;
+    }
+
+    .quiz-result {
+      margin-top: 16px;
+      padding: 16px;
+      border-radius: 14px;
+      background: rgba(0, 217, 126, 0.14);
+      border: 1px solid #00d97e;
+      display: none;
+    }
+
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.82);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      z-index: 200;
+      padding: 16px;
+    }
+
+    .modal-backdrop.open {
+      display: flex;
+    }
+
+    .modal-box {
+      background: #06281b;
+      border: 2px solid #00d97e;
+      border-radius: 22px;
+      width: 100%;
+      max-width: 540px;
+      max-height: 90dvh;
+      overflow-y: auto;
+      padding: 22px;
+    }
+
+    .modal-box h3 {
+      font-size: 1.25rem;
+      margin-bottom: 12px;
+      color: #fde047;
+    }
+
+    .form-control {
+      width: 100%;
+      min-height: 44px;
+      background: rgba(0, 0, 0, 0.35);
+      border: 1px solid rgba(0, 217, 126, 0.4);
+      border-radius: 12px;
+      padding: 12px;
+      color: #ffffff;
+      font-size: 16px;
+      margin-bottom: 12px;
+    }
+
+    .presets-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 12px;
+    }
+
+    .preset-chip {
+      background: rgba(0, 217, 126, 0.15);
+      border: 1px solid rgba(0, 217, 126, 0.4);
+      color: #ffffff;
+      padding: 6px 12px;
+      border-radius: 999px;
+      font-size: 0.82rem;
+      cursor: pointer;
+      touch-action: manipulation;
+    }
+
+    footer {
+      margin-top: 32px;
+      border-top: 1px solid rgba(0, 217, 126, 0.35);
+      background: #02140d;
+      padding: 20px 0;
+      text-align: center;
+      color: #cbd5e1;
+      font-size: 0.88rem;
+    }
+
+    footer strong {
+      color: #ffffff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container nav-bar">
+      <div class="brand">
+        <span class="brand-badge">اعتزاز | EATIZAZ</span>
+        <span class="hashtag-pill">&#x202B;#يامال_العز&#x202C;</span>
+        <div class="brand-info">
+          <h1>حملة يامَال العِز — فخر وعزة وأنفة واعتزاز بجنودنا البواسل</h1>
+          <p>المدرسة المتوسطة السادسة بالقطيف</p>
+        </div>
+      </div>
+      <div class="nav-actions">
+        <a href="#flag-studio" class="btn btn-outline">🇸🇦 العلم والنشيد</a>
+        <a href="#quiz-section" class="btn btn-gold">🏆 مسابقة اعتزاز</a>
+        <a href="#participate" class="btn btn-primary">🎖️ عبّري عن فخرك وعزتك</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="hero-section">
+    <div class="container">
+      <div class="banner-wrapper">
+        <img id="mainBannerImg" src="WhatsApp Image 2026-12-12 at 8.39.19 PM.jpeg" alt="حملة يامال العز - المدرسة المتوسطة السادسة بالقطيف" />
+      </div>
+
+      <div class="credits-strip">
+        <div class="credits-text">
+          <span class="credit-pill">🏫 <strong>المدرسة المتوسطة السادسة بالقطيف</strong></span>
+          <span class="credit-pill">👩‍🏫 إعداد المعلمة: <strong>وجدان عبدالرحمن الزهراني</strong></span>
+          <span class="credit-pill">🎖️ مديرة المدرسة: <strong>لطيفة الدوسري</strong></span>
+        </div>
+        <button type="button" class="btn btn-gold" onclick="toggleFlagSong()">🇸🇦 تشغيل / إيقاف «تحت بيرق سيدي»</button>
+      </div>
+    </div>
+  </section>
+
+  <section id="flag-studio">
+    <div class="container">
+      <div class="section-header">
+        <h2>🇸🇦 العلم السعودي — أغنية «تحت بيرق سيدي»</h2>
+        <p>اضغطي على صورة العلم لتشغيل أغنية «تحت بيرق سيدي» باستمرار</p>
+      </div>
+
+      <div class="flag-showcase-card">
+        <div class="flag-top-row">
+          <span class="hashtag-pill">&#x202B;#يامال_العز&#x202C;</span>
+          <button type="button" onclick="toggleFlagSong()" class="btn btn-gold">🔊 تشغيل / إيقاف الأغنية</button>
+        </div>
+
+        <div id="flagFrame" class="flag-frame" onclick="toggleFlagSong()" title="اضغطي هنا لتشغيل أو إيقاف أغنية تحت بيرق سيدي">
+          <img id="saudiFlagImg" src="WhatsApp Image 2026-12-12 at 9.25.31 PM.jpeg" alt="العلم السعودي التفاعلي" />
+        </div>
+
+        <div id="flagStatusBadge" class="flag-overlay-badge">
+          ▶️ اضغطي على العلم لتشغيل «تحت بيرق سيدي» باستمرار
+        </div>
+
+        <div class="bayraq-counter">
+          <span>🇸🇦 تحية فخر وعزة بجنودنا:</span>
+          <span id="bayraqCountDisplay">١٤٢</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <video id="flagMediaPlayer" loop playsinline webkit-playsinline preload="auto" style="position:fixed; width:1px; height:1px; opacity:0.01; pointer-events:none; bottom:0; right:0;">
+    <source id="flagMediaSource" src="WhatsApp Audio 2026-12-12 at 8.59.06 PM.mp4" type="video/mp4" />
+  </video>
+
+  <section id="participate">
+    <div class="container">
+      <div class="section-header">
+        <h2>🎖️ عبارات الفخر والعزة والامتنان لجنودنا البواسل</h2>
+        <p>اكتبي كلمة فخر وعزة وأنفة واعتزاز بحماة حدودنا المرابطين</p>
+      </div>
+
+      <div class="roles-grid">
+        <div class="role-card" onclick="openModal('أولياء الأمور')">
+          <div class="role-icon">👨‍👩‍👧</div>
+          <h3>كلمات أولياء الأمور</h3>
+          <p>عبارات فخر وعزة وأنفة برجال الوطن وبسالة أبطاله</p>
+          <span class="btn btn-primary">🎖️ أضف عبارة فخر وعزة</span>
+        </div>
+
+        <div class="role-card" onclick="openModal('منسوبات المدرسة')">
+          <div class="role-icon">👩‍🏫</div>
+          <h3>رسائل منسوبات المدرسة</h3>
+          <p>كلمات فخر واعتزاز وأنفة من إدارة ومعلمات المدرسة</p>
+          <span class="btn btn-gold">✍️ أضيفي رسالة فخر وعزة</span>
+        </div>
+
+        <div class="role-card" onclick="openModal('الطالبات')">
+          <div class="role-icon">🎓</div>
+          <h3>رسائل الطالبات</h3>
+          <p>عبارات فخر وعزة واعتزاز بأبطالنا حماة الحد الجنوبي</p>
+          <span class="btn btn-primary">💚 أضيفي عبارة اعتزاز</span>
+        </div>
+
+        <a href="#quiz-section" class="role-card" style="text-decoration:none;">
+          <div class="role-icon">🏆</div>
+          <h3>مسابقة برنامج اعتزاز</h3>
+          <p>أجيبي عن الأسئلة الثلاث واحصلي على شهادة اعتزاز وتقدير</p>
+          <span class="btn btn-gold">🎯 ابدئي المسابقة</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section id="wall">
+    <div class="container">
+      <div class="section-header">
+        <h2>🛡️ جدار الفخر والعزة والامتنان لجنودنا البواسل</h2>
+        <p>عبارات فخر وعزة واعتزاز من منسوبات وطالبات وأولياء أمور المدرسة المتوسطة السادسة بالقطيف</p>
+      </div>
+
+      <div class="filter-tabs">
+        <button type="button" class="tab-btn active" onclick="filterMessages('الكل', this)">الكل</button>
+        <button type="button" class="tab-btn" onclick="filterMessages('أولياء الأمور', this)">أولياء الأمور</button>
+        <button type="button" class="tab-btn" onclick="filterMessages('منسوبات المدرسة', this)">منسوبات المدرسة</button>
+        <button type="button" class="tab-btn" onclick="filterMessages('الطالبات', this)">الطالبات</button>
+      </div>
+
+      <div id="syncStatus" class="sync-status"></div>
+      <div id="messagesWall" class="messages-wall"></div>
+    </div>
+  </section>
+
+  <section id="quiz-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>🏆 مسابقة برنامج اعتزاز</h2>
+        <p>اختبري معلوماتكِ الوطنية عبر ٣ أسئلة حول برنامج اعتزاز</p>
+      </div>
+
+      <div class="quiz-card">
+        <input type="text" id="participantName" class="form-control" placeholder="اكتبي اسمكِ للشهادة (مثال: رغد / أ. وجدان)" />
+
+        <div class="question-box">
+          <div class="question-title">السؤال الأول: يعد برنامج اعتزاز أحد البرامج الاستراتيجية في وزارة:</div>
+          <label class="option-item"><input type="radio" name="q1" value="health" /> وزارة الصحة</label>
+          <label class="option-item"><input type="radio" name="q1" value="education" /> وزارة التعليم</label>
+          <label class="option-item"><input type="radio" name="q1" value="defense" /> وزارة الدفاع</label>
+        </div>
+
+        <div class="question-box">
+          <div class="question-title">السؤال الثاني: يهدف برنامج «اعتزاز» بشكل أساسي إلى تعزيز:</div>
+          <label class="option-item"><input type="radio" name="q2" value="pride" /> الاعتزاز بالوطن وتقدير حماة الأمن والدفاع وبطولاتهم</label>
+          <label class="option-item"><input type="radio" name="q2" value="sports" /> تنظيم البطولات الرياضية الدولية فقط</label>
+          <label class="option-item"><input type="radio" name="q2" value="trade" /> إدارة السجلات التجارية للشركات</label>
+        </div>
+
+        <div class="question-box">
+          <div class="question-title">السؤال الثالث: تجسّد مشاركة منسوبات وطالبات المدرسة المتوسطة السادسة بالقطيف في حملة «يامَال العِز»:</div>
+          <label class="option-item"><input type="radio" name="q3" value="loyalty" /> الولاء والانتماء والاعتزاز بالوطن وقيادته وقواته المسلحة</label>
+          <label class="option-item"><input type="radio" name="q3" value="none" /> نشاطاً موسمياً بلا أثر وطني</label>
+          <label class="option-item"><input type="radio" name="q3" value="other" /> إعلاناً تجارياً خارجياً</label>
+        </div>
+
+        <button type="button" class="btn btn-gold" onclick="gradeQuiz()">✅ إرسال الإجابات وإصدار الشهادة</button>
+
+        <div id="quizResult" class="quiz-result"></div>
+      </div>
+    </div>
+  </section>
+
+  <div id="messageModal" class="modal-backdrop">
+    <div class="modal-box">
+      <h3 id="modalTitle">إضافة عبارة فخر وعزة وأنفة بجنودنا</h3>
+      <input type="text" id="senderName" class="form-control" placeholder="الاسم الكريم (اختياري)" />
+      
+      <div class="presets-list">
+        <span class="preset-chip" onclick="usePreset('بكم تعلو الهامات عزةً وأنفةً يا جنودنا البواسل، فأنتم رمز الشجاعة والشموخ والمجد الذي لا يلين.')">🎖️ بكم تعلو الهامات عزةً وأنفة</span>
+        <span class="preset-chip" onclick="usePreset('نرفع رؤوسنا فخراً واعتزازاً بكم يا حماة العز، فأنتم عنوان الهيبة والمروءة وصناع البطولات الخالدة.')">🇸🇦 نفخر بكم يا حماة العز</span>
+        <span class="preset-chip" onclick="usePreset('كلنا فخر وعزة وأنفة بأبطالنا الميامين، الذين يسطّرون أروع ملاحم الإباء والكرامة على ثرى الوطن.')">🛡️ كلنا فخر وعزة وأنفة بأبطالنا</span>
+      </div>
+
+      <textarea id="senderMessage" rows="4" class="form-control" placeholder="اكتبي عبارة فخر وعزة وأنفة واعتزاز بجنودنا البواسل..."></textarea>
+
+      <div style="display:flex; gap:10px; justify-content:flex-end;">
+        <button type="button" class="btn btn-outline" onclick="closeModal()">إلغاء</button>
+        <button type="button" id="submitMsgBtn" class="btn btn-primary" onclick="submitMessage()">نشر الفخر والاعتزاز 🇸🇦</button>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="container">
+      <p>حملة <strong>&#x202B;#يامال_العز&#x202C;</strong> — فخر وعزة وأنفة واعتزاز بجنودنا البواسل — <strong>المدرسة المتوسطة السادسة بالقطيف</strong></p>
+      <p style="margin-top:6px;">إعداد المعلمة: <strong>وجدان عبدالرحمن الزهراني</strong> • مديرة المدرسة: <strong>لطيفة الدوسري</strong></p>
+    </div>
+  </footer>
+
+  <script>
+    var GOOGLE_SHEET_API_URL = 'https://script.google.com/macros/s/AKfycbz1pOUa4IIQ622UJZLH0aE4emPnxVlGVBKzks_m5w8Siy3p6QH5nmJthDyMHjEicshU/exec';
+
+    function toEasternArabic(num) {
+      var digits = ['٠','١','٢','٣','٤','٥','٦','٧','٨','٩'];
+      return String(num).replace(/\d/g, function(d) { return digits[d]; });
+    }
+
+    var bayraqCount = 142;
+    var currentRole = 'الطالبات';
+    var currentFilter = 'الكل';
+    var flagPlayer = document.getElementById('flagMediaPlayer');
+
+    function toggleFlagSong() {
+      bayraqCount++;
+      document.getElementById('bayraqCountDisplay').textContent = toEasternArabic(bayraqCount);
+
+      var frame = document.getElementById('flagFrame');
+      var badge = document.getElementById('flagStatusBadge');
+      flagPlayer.loop = true;
+      flagPlayer.muted = false;
+
+      if (flagPlayer.paused) {
+        var playPromise = flagPlayer.play();
+        if (playPromise && typeof playPromise.then === 'function') {
+          playPromise.then(function() {
+            frame.classList.add('playing');
+            badge.textContent = '🔊 «تحت بيرق سيدي» يعمل باستمرار... (اضغطي للإيقاف)';
+          }).catch(function() {
+            badge.textContent = '⚠️ اضغطي مرة أخرى أو تأكدي من وجود ملف الأغنية في نفس المجلد';
+          });
+        } else {
+          frame.classList.add('playing');
+          badge.textContent = '🔊 «تحت بيرق سيدي» يعمل باستمرار... (اضغطي للإيقاف)';
+        }
+      } else {
+        flagPlayer.pause();
+        frame.classList.remove('playing');
+        badge.textContent = '▶️ تم الإيقاف — اضغطي على العلم لإعادة التشغيل المستمر';
+      }
+    }
+
+    var defaultMessages = [
+      {
+        name: 'أ. وجدان عبدالرحمن الزهراني',
+        role: 'منسوبات المدرسة',
+        text: 'بكم تعلو الهامات عزةً وأنفةً يا جنودنا البواسل، فأنتم عنوان الشموخ والمجد والإباء واعتزازنا الدائم.',
+        likes: 32
+      },
+      {
+        name: 'أ. لطيفة الدوسري — مديرة المدرسة',
+        role: 'منسوبات المدرسة',
+        text: 'نعتز ونفخر ببطولات وتضحيات رجال قواتنا المسلحة، فأنتم رمز العزة والأنفة والهيبة التي تفتخر بها الأجيال.',
+        likes: 38
+      },
+      {
+        name: 'ولي أمر طالبة',
+        role: 'أولياء الأمور',
+        text: 'بكم يزهو المجد ويسمو الفخر يا أبطال الوطن، فأنتم سياج العزة والأنفة وحماة الكرامة والسيادة.',
+        likes: 25
+      },
+      {
+        name: 'طالبة بالصف الأول المتوسط',
+        role: 'الطالبات',
+        text: 'يا حماة الوطن وأبطاله، نفخر بكم وبأنفتكم وعزتكم، فأنتم فخرنا واعتزازنا في كل حين.',
+        likes: 29
+      }
+    ];
+
+    var messages = defaultMessages.slice();
+
+    function fetchSheetMessages() {
+      if (!GOOGLE_SHEET_API_URL) {
+        try {
+          var saved = localStorage.getItem('yamal_soldiers_pride_v3');
+          if (saved) messages = JSON.parse(saved);
+        } catch (e) {}
+        renderMessages();
+        return;
+      }
+
+      document.getElementById('syncStatus').textContent = '⏳ جاري تحديث رسائل المشاركين...';
+      fetch(GOOGLE_SHEET_API_URL)
+        .then(function(res) { return res.json(); })
+        .then(function(data) {
+          if (Array.isArray(data) && data.length > 0) {
+            messages = data;
+          }
+          document.getElementById('syncStatus').textContent = '';
+          renderMessages();
+        })
+        .catch(function() {
+          document.getElementById('syncStatus').textContent = '';
+          renderMessages();
+        });
+    }
+
+    function openModal(role) {
+      currentRole = role;
+      document.getElementById('modalTitle').textContent = 'إضافة عبارة فخر وعزة وأنفة — ' + role;
+      document.getElementById('messageModal').classList.add('open');
+    }
+
+    function closeModal() {
+      document.getElementById('messageModal').classList.remove('open');
+    }
+
+    function usePreset(text) {
+      document.getElementById('senderMessage').value = text;
+    }
+
+    function submitMessage() {
+      var nameInput = document.getElementById('senderName').value.trim();
+      var msgInput = document.getElementById('senderMessage').value.trim();
+      if (!msgInput) {
+        alert('فضلاً اكتبي عبارة الفخر والعزة والأنفة أولاً.');
+        return;
+      }
+
+      var newEntry = {
+        name: nameInput || ('مشاركة من ' + currentRole),
+        role: currentRole,
+        text: msgInput,
+        likes: 1
+      };
+
+      messages.unshift(newEntry);
+      renderMessages();
+
+      document.getElementById('senderName').value = '';
+      document.getElementById('senderMessage').value = '';
+      closeModal();
+
+      if (GOOGLE_SHEET_API_URL) {
+        document.getElementById('syncStatus').textContent = '⏳ جاري حفظ رسالتكِ ليراها الجميع...';
+        fetch(GOOGLE_SHEET_API_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify(newEntry)
+        }).then(function() {
+          setTimeout(fetchSheetMessages, 1500);
+        }).catch(function() {
+          document.getElementById('syncStatus').textContent = '';
+        });
+      } else {
+        try {
+          localStorage.setItem('yamal_soldiers_pride_v3', JSON.stringify(messages));
+        } catch (e) {}
+      }
+    }
+
+    function filterMessages(role, btn) {
+      currentFilter = role;
+      var tabs = document.querySelectorAll('.tab-btn');
+      for (var i = 0; i < tabs.length; i++) {
+        tabs[i].classList.remove('active');
+      }
+      btn.classList.add('active');
+      renderMessages();
+    }
+
+    function likeMessage(index) {
+      messages[index].likes++;
+      renderMessages();
+
+      if (GOOGLE_SHEET_API_URL && messages[index].row) {
+        fetch(GOOGLE_SHEET_API_URL, {
+          method: 'POST',
+          mode: 'no-cors',
+          headers: { 'Content-Type': 'text/plain;charset=utf-8' },
+          body: JSON.stringify({ action: 'like', row: messages[index].row })
+        }).catch(function() {});
+      } else {
+        try {
+          localStorage.setItem('yamal_soldiers_pride_v3', JSON.stringify(messages));
+        } catch (e) {}
+      }
+    }
+
+    function renderMessages() {
+      var wall = document.getElementById('messagesWall');
+      wall.innerHTML = '';
+      for (var i = 0; i < messages.length; i++) {
+        var m = messages[i];
+        if (currentFilter !== 'الكل' && m.role !== currentFilter) continue;
+        var card = document.createElement('div');
+        card.className = 'msg-card';
+        card.innerHTML =
+          '<div class="msg-header">' +
+            '<span class="msg-author">' + m.name + '</span>' +
+            '<span class="msg-badge">' + m.role + '</span>' +
+          '</div>' +
+          '<p class="msg-body">' + m.text + '</p>' +
+          '<button type="button" class="like-btn" onclick="likeMessage(' + i + ')">🎖️ فخر وعزة (' + toEasternArabic(m.likes) + ')</button>';
+        wall.appendChild(card);
+      }
+    }
+
+    function gradeQuiz() {
+      var q1 = document.querySelector('input[name="q1"]:checked');
+      var q2 = document.querySelector('input[name="q2"]:checked');
+      var q3 = document.querySelector('input[name="q3"]:checked');
+
+      if (!q1 || !q2 || !q3) {
+        alert('فضلاً أجيبي عن جميع الأسئلة الثلاثة أولاً.');
+        return;
+      }
+
+      var score = 0;
+      if (q1.value === 'defense') score++;
+      if (q2.value === 'pride') score++;
+      if (q3.value === 'loyalty') score++;
+
+      var name = document.getElementById('participantName').value.trim() || 'مشاركة وطنية';
+      var resBox = document.getElementById('quizResult');
+      resBox.style.display = 'block';
+      resBox.innerHTML =
+        '<h3 style="color:#fde047; margin-bottom:8px;">🏅 شهادة اعتزاز وتقدير — نتيجتكِ: ' + toEasternArabic(score) + ' من ٣</h3>' +
+        '<p>تتقدم <strong>المدرسة المتوسطة السادسة بالقطيف</strong> بالشكر والتقدير لـ: <strong>' + name + '</strong> على تفاعلها وفخرها واعتزازها بجنودنا البواسل في حملة <strong>&#x202B;#يامال_العز&#x202C;</strong>.</p>' +
+        '<p style="margin-top:6px; font-size:0.9rem; color:#cbd5e1;">إعداد المعلمة: وجدان عبدالرحمن الزهراني • مديرة المدرسة: لطيفة الدوسري</p>';
+    }
+
+    fetchSheetMessages();
+  </script>
+</body>
+</html>
